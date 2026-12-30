@@ -21,7 +21,7 @@
       "articles": "Script-managed. Do not edit by hand.",
       "flags": "Script-managed. Possible-move flags land here for your review."
     },
-    "last_script_run": "2026-12-29T09:27:32+00:00"
+    "last_script_run": "2026-12-30T09:15:52+00:00"
   },
   "journalists": [
     {
@@ -381,6 +381,20 @@
       "relationship_notes": "",
       "gnews_query": null,
       "articles": [
+        {
+          "title": "Why has the US launched an attack on Cuba?",
+          "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+          "published": "2026-12-28T14:19:07Z",
+          "source_name": "BBC News",
+          "source_domain": "bbc.co.uk"
+        },
+        {
+          "title": "Cuba strike 'hasn't come out of nowhere', says Frank Gardner",
+          "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+          "published": "2026-12-28T09:35:35Z",
+          "source_name": "BBC News",
+          "source_domain": "bbc.co.uk"
+        },
         {
           "title": "Rob Brydon and Gruffalo creator Julia Donaldson join Hay Festival 40th anniversary line-up",
           "link": "https://www.bbc.co.uk/news/articles/c6lym94xm4n2o",
